@@ -35,3 +35,20 @@ h1{
   background-size: 200px 200px; /*expanded, hope to make it more random */
   background-repeat: repeat;
 }
+
+.fade-in-text {
+  opacity: 1;
+  animation-name: fadeInText;
+  animation-iteration-count: 1;
+  animation-timing-function: ease-in;
+  animation-duration: 5s;
+}
+
+@keyframes fadeInText {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
