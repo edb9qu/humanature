@@ -42,6 +42,14 @@ h1{
   animation-name: fadeInText;
   animation-iteration-count: 1;
   animation-timing-function: ease-in;
+  animation-duration: 10s;
+}
+
+.fade-in-title {
+  opacity: 1;
+  animation-name: fadeInText;
+  animation-iteration-count: 1;
+  animation-timing-function: ease-in;
   animation-duration: 5s;
 }
 
@@ -53,6 +61,4 @@ h1{
     opacity: 1;
   }
 }
-=======
-}
->>>>>>> 1e6a4a3ca76386fc5dbc1f43bdda17cb3db1194f
+
