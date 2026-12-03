@@ -46,7 +46,7 @@ h2{
   animation-name: fadeInText;
   animation-iteration-count: 1;
   animation-timing-function: ease-in;
-  animation-duration: 10s;
+  animation-duration: 7s;
 }
 
 .fade-in-title {
@@ -55,9 +55,28 @@ h2{
   animation-name: fadeInText;
   animation-iteration-count: 1;
   animation-timing-function: ease-in;
-  animation-duration: 5s;
+  animation-duration: 4s;
 }
 
+.fade-in-button {
+  text-align: center;
+  opacity: 1;
+  background-color: darkgreen;
+  color:#eee;
+  animation-name: fadeInText;
+  animation-iteration-count: 1;
+  animation-timing-function: ease-in;
+  animation-duration: 10s;
+}
+
+.fade-in-welcome {
+  text-align: center;
+  opacity: 1;
+  animation-name: fadeInText;
+  animation-iteration-count: 1;
+  animation-timing-function: ease-in;
+  animation-duration: 2s;
+}
 @keyframes fadeInText {
   0% {
     opacity: 0;
@@ -67,3 +86,43 @@ h2{
   }
 }
 
+/* main centering boxes */
+.flex-div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 75vh;
+}
+.item {
+  padding: 10px;
+  background-color: #000000;
+}
+
+/* button boxes, orders them sideways */
+.flex-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.promptbuttons {
+  padding: 10px;
+  background-color: #000000;
+}
+.healthyitem {
+  padding: 15px;
+  background-color:#e7c0d5;
+  color: black;
+}
+
+.saveitem {
+  padding: 15px;
+  background-color:#96e0a6;
+  color: black;
+}
+
+.protectitem {
+  padding: 15px;
+  background-color:#b9e0eb;
+  color: black;
+}
