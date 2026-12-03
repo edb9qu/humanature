@@ -1,6 +1,6 @@
 const startgrowing = document.getElementById("grow-button")
 
-addEventListener("click", function(){
+startgrowing.addEventListener("click", function(){
     const visited = localStorage.getItem("userdata")
     if (visited !== null){
         window.location.href = 'dashboard.html';
