@@ -6,6 +6,9 @@ h1{
     color:white;
 }
 
+h2{
+    color:white;
+}
 #space, .stars {
   top: 0;
   bottom: 0;
@@ -34,10 +37,11 @@ h1{
     /* radial-gradient(1px 1px at 390px 350px, #fff, rgba(0,0,0,0)),; */
   background-size: 200px 200px; /*expanded, hope to make it more random */
   background-repeat: repeat;
-<<<<<<< HEAD
+
 }
 
 .fade-in-text {
+  text-align: center;
   opacity: 1;
   animation-name: fadeInText;
   animation-iteration-count: 1;
@@ -46,6 +50,7 @@ h1{
 }
 
 .fade-in-title {
+  text-align: center;
   opacity: 1;
   animation-name: fadeInText;
   animation-iteration-count: 1;
