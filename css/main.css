@@ -34,6 +34,7 @@ h1{
     /* radial-gradient(1px 1px at 390px 350px, #fff, rgba(0,0,0,0)),; */
   background-size: 200px 200px; /*expanded, hope to make it more random */
   background-repeat: repeat;
+<<<<<<< HEAD
 }
 
 .fade-in-text {
@@ -52,3 +53,6 @@ h1{
     opacity: 1;
   }
 }
+=======
+}
+>>>>>>> 1e6a4a3ca76386fc5dbc1f43bdda17cb3db1194f
