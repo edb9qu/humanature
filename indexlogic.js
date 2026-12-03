@@ -15,9 +15,7 @@ const welcomebuttons = document.querySelectorAll(".promptbuttons");//this target
 
 
 welcomebuttons.forEach((button) => {
-    button.addEventListener("click", (e) => {
-        e.preventDefault();
+    button.addEventListener("click", () => {
         button.classList.toggle("sparkle");
-        return false;
     });
 });
