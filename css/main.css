@@ -61,6 +61,9 @@ h2{
 .fade-in-button {
   text-align: center;
   opacity: 1;
+  border-radius: 12px;
+  padding: 20px;
+  font-size: large;
   background-color: darkgreen;
   color:#eee;
   animation-name: fadeInText;
@@ -105,24 +108,35 @@ h2{
   justify-content: center;
   align-items: center;
 }
-.promptbuttons {
+.promptbuttonitem {
   padding: 10px;
   background-color: #000000;
 }
+
+.promptbuttons{
+  padding:1px;
+}
 .healthyitem {
   padding: 15px;
+  border-radius: 12px;
   background-color:#e7c0d5;
   color: black;
 }
 
 .saveitem {
   padding: 15px;
+  border-radius: 12px;  
   background-color:#96e0a6;
   color: black;
 }
 
 .protectitem {
   padding: 15px;
+  border-radius: 12px;
   background-color:#b9e0eb;
   color: black;
+}
+
+.sparkle {
+  border: 2px dashed lightyellow;
 }
