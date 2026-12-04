@@ -84,6 +84,9 @@ h2{
   0% {
     opacity: 0;
   }
+  50% {
+    opacity: .75;
+  }
   100% {
     opacity: 1;
   }
@@ -138,5 +141,14 @@ h2{
 }
 
 .sparkle {
-  border: 2px dashed lightyellow;
+  border: 5px dashed lightyellow;
+}
+
+@keyframes centerreason {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }

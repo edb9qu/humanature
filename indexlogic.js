@@ -11,11 +11,3 @@ startgrowing.addEventListener("click", function(){
     //error handling should later be implemented
 
 })
-const welcomebuttons = document.querySelectorAll(".promptbuttons");//this targets all buttons with prompt buttons class
-
-
-welcomebuttons.forEach((button) => {
-    button.addEventListener("click", () => {
-        button.classList.toggle("sparkle");
-    });
-});
